@@ -57,7 +57,7 @@ In this tutorial page, you will learn about how to configure Arduino IDE and you
  
         void loop(){}
 
-* Step 7: Upload the code in Step 6 to the board and check if the board is connected to the campus WiFi. If successful, the device's IP address should be shown in the serial monitor (see the example below).
+* Step 7: Upload the code in Step 6 to the board and check if the board is connected to the campus WiFi. Note that press the reset button on the board to start a new session in the serial monitor. If successful, the device's IP address should be shown in the serial monitor (see the example below).
 
         Connecting to University of Washington
         .
