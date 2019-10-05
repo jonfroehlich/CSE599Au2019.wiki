@@ -1,4 +1,4 @@
-In this tutorial page, you will learn about how to configure Arduino IDE and your laptop for Adafruit HUZZAH32 (ESP32 Feather board) programming.
+In this tutorial page, you will learn about how to configure Arduino IDE and your laptop for programming Adafruit HUZZAH32 (ESP32 Feather board) and connecting it to the campus WiFi.
 
 
 * Step 1: Select the matched version of USB driver (http://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers) for your laptop.
