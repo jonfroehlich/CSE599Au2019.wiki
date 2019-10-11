@@ -5,7 +5,7 @@ In this tutorial page, you will learn about how to configure Arduino IDE and you
 
 * Step 2: Download the latest released version of Arduino IDE (https://www.arduino.cc/en/Main/Software) 
 
-* Step 3: Launch Arduino IDE, go to menu "Preferences" then add this string to "Additional Board Manager URLs": "https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/boards_manager.md". Click OK. 
+* Step 3: Launch Arduino IDE, go to menu "Preferences" then add this string to "Additional Board Manager URLs": "https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/boards_manager.md" (More info on this https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/boards_manager.md[here].) Click OK. 
 
 * Step 4: Still in the Arduino IDE, go to menu "Tools -> Board -> Boards Manager", search for "esp32", install "esp32 by Espressif Systems (version 1.0.2)".
 
