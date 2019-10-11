@@ -25,6 +25,21 @@ void setup(){
 void loop(){}
 ```        
 
+After you upload the code, open the Serial Monitor, and then hit 'reset' on the board, you should get something like this printed out in Serial Monitor.
+
+```
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:1
+load:0x3fff0018,len:4
+load:0x3fff001c,len:1044
+load:0x40078000,len:8896
+load:0x40080400,len:5816
+entry 0x400806ac
+Device MAC address:3C:71:BF:7D:58:10
+```
+
 * Step 6: Go to manual Wifi registration of wireless devices (https://itconnect.uw.edu/connect/uw-networks/campus-wi-fi/manual-wifi-reg/). Fill out the form (http://register.wifi.uw.edu/guest/mac_create.php) with the recorded MAC address (note that the form must be opened with the campus WiFi).
 
 * Step 7: Use the following Arduino code to get the board connected to the campus WiFi. 
