@@ -10,54 +10,58 @@ In this tutorial page, you will learn about how to configure Arduino IDE and you
 * Step 4: Still in the Arduino IDE, go to menu "Tools -> Board -> Boards Manager", search for "esp32", install "esp32 by Espressif Systems (version 1.0.2)".
 
 * Step 5: Use the following Arduino code to obtain the board's MAC address. The device's MAC address will be printed in the serial monitor. Record the MAC address for later manual WiFi registration.
-        
-        #include <WiFi.h>
- 
-        void setup(){
-          Serial.begin(115200);
- 
-          WiFi.mode(WIFI_STA);
- 
-          Serial.println(WiFi.macAddress());
-        }
- 
-        void loop(){}
+
+```
+#include <WiFi.h>
+
+void setup(){
+  Serial.begin(115200);
+
+  WiFi.mode(WIFI_STA);
+
+  Serial.println(WiFi.macAddress());
+}
+
+void loop(){}
+```        
 
 * Step 6: Go to manual Wifi registration of wireless devices (https://itconnect.uw.edu/connect/uw-networks/campus-wi-fi/manual-wifi-reg/). Fill out the form (http://register.wifi.uw.edu/guest/mac_create.php) with the recorded MAC address (note that the form must be opened with the campus WiFi).
 
 * Step 7: Use the following Arduino code to get the board connected to the campus WiFi. 
 
-        #include <WiFi.h>
+```
+#include <WiFi.h>
 
-        // WiFi related
-        const char* ssid = "University of Washington";
-        const char* password =  "";
- 
-        void setup(){
-          Serial.begin(115200);
-          delay(10);
+// WiFi related
+const char* ssid = "University of Washington";
+const char* password =  "";
 
-          // We start by connecting to a WiFi network
-          Serial.println();
-          Serial.println();
-          Serial.print("Connecting to ");
-          Serial.println(ssid);
+void setup(){
+  Serial.begin(115200);
+  delay(10);
 
-          WiFi.begin(ssid, password);
+  // We start by connecting to a WiFi network
+  Serial.println();
+  Serial.println();
+  Serial.print("Connecting to ");
+  Serial.println(ssid);
 
-          while (WiFi.status() != WL_CONNECTED) {
-            delay(500);
-            Serial.print(".");
-          }
+  WiFi.begin(ssid, password);
 
-          // the network is successfully connected
-          Serial.println("");
-          Serial.println("WiFi connected");
-          Serial.println("IP address: ");
-          Serial.println(WiFi.localIP());
-        }
- 
-        void loop(){}
+  while (WiFi.status() != WL_CONNECTED) {
+    delay(500);
+    Serial.print(".");
+  }
+
+  // the network is successfully connected
+  Serial.println("");
+  Serial.println("WiFi connected");
+  Serial.println("IP address: ");
+  Serial.println(WiFi.localIP());
+}
+
+void loop(){}
+```        
 
 * Step 8: Upload the code in Step 6 to the board and check if the board is connected to the campus WiFi. Note that press the reset button on the board to start a new session in the serial monitor. If successful, the device's IP address should be shown in the serial monitor (see the example below).
 
