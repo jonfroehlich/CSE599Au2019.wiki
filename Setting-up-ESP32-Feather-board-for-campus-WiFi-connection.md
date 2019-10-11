@@ -9,7 +9,7 @@ In this tutorial page, you will learn about how to configure Arduino IDE and you
 
 * Step 4: Still in the Arduino IDE, go to menu "Tools -> Board -> Boards Manager", search for "esp32", install "esp32 by Espressif Systems (version 1.0.2)".
 
-* Step 5: Use the following Arduino code to obtain the board's MAC address. The device's MAC address will be printed in the serial monitor. Record the MAC address for later manual WiFi registration.
+* Step 5: Use the following Arduino code to obtain the board's MAC address. The device's MAC address will be printed in the serial monitor. Record the MAC address for later manual WiFi registration. Upload the code to the board, open Serial Monitor, and then hit the 'reset' button on the board.
 
 ```
 #include <WiFi.h>
